@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>true</IsPackable>
+    <Version>1.0.0</Version>
+    <PackageId>Wagenheimer.MsxGraphics</PackageId>
+    <Authors>Cezar Wagenheimer</Authors>
+    <Description>Pure C# MSX graphics and cartridge-data formats: TMS9918 SCREEN 2 and sprites, V9938 mode-2 sprites, Konami RLE, 4bpp packing, strict PNG reading, IPS patches, MSX-DOS FAT12 disk images, BLOAD binaries and offline HTML extraction reports. No engine, GPU or emulator dependency.</Description>
+    <PackageTags>msx;tms9918;v9938;vdp;retro;graphics;rom;extraction;fat12;ips</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/wagenheimer/MsxGraphics</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/wagenheimer/MsxGraphics</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Reports/Report.html" LogicalName="MsxGraphics.Report.html" />
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

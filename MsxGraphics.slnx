@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Wagenheimer.MsxGraphics/Wagenheimer.MsxGraphics.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Wagenheimer.MsxGraphics.Tests/Wagenheimer.MsxGraphics.Tests.csproj" />
+  </Folder>
+</Solution>
