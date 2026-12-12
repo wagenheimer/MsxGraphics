@@ -1,5 +1,7 @@
 # Wagenheimer.MsxGraphics
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/)
+
 🇧🇷 [Leia em português](README.pt-BR.md)
 
 **The MSX video chip, decoded in plain C#.** Give it the bytes a cartridge left in VRAM and it gives you
